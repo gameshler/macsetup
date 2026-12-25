@@ -7,7 +7,7 @@
 
 DEPENDENCIES='tree unzip python pipx cmake make jq fd ripgrep automake autoconf ffmpeg imagemagick tlrc rust git uv'
 
-CASKS='ghostty alfred rectangle keka docker-desktop conductor claude-code'
+CASKS='ghostty alfred rectangle keka docker-desktop conductor t3-code blender claude-code'
 
 GLOBAL_PACKAGES='lite-server http-server license gitignore'
 
