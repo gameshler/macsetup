@@ -38,7 +38,8 @@ setup_zsh() {
     printf "%b\n" "Setting up Zsh configuration..."
 
     mkdir -p "$HOME/.config"
-
+    mkdir -p "$HOME/.local/share/zsh"
+    
     if [ -f "$DOT_FILES/starship.toml" ]; then
         cp "$DOT_FILES/starship.toml" "$HOME/.config/starship.toml"
         printf "%b\n" "Installed starship config."
